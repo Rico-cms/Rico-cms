@@ -44,5 +44,5 @@ I build web apps for learning and school management, as well as AI tools like **
 <div align="center">
   <sub>Building useful digital experiences, one project at a time.</sub>
   <br />
-  <img src="assets/animated-desk-work-sequence.gif" width="220" alt="Animated scene of someone working at a laptop" />
+  <img src="assets/animated-desk-work-sequence.gif" width="140" alt="Animated scene of someone working at a laptop" />
 </div>
